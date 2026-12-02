@@ -1,0 +1,70 @@
+# --- Unity: carpetas que se regeneran ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Archivos generados por los IDE
+.vs/
+.vscode/
+.idea/
+.consulo/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+*.apk
+*.aab
+*.unitypackage
+.DS_Store
+Thumbs.db
+
+# Capturas de desarrollo (pesan y se regeneran)
+/Captures/
+
+# --- Packs de la Asset Store (licencia: no se pueden publicar) ---
+# Ver README.md para instalarlos desde tu cuenta de Unity.
+/Assets/BOXOPHOBIC/
+/Assets/BOXOPHOBIC.meta
+/Assets/Bitgem/
+/Assets/Bitgem.meta
+/Assets/Low Poly Environment Starter Kit/
+/Assets/Low Poly Environment Starter Kit.meta
+/Assets/LowPoly_Foliage/
+/Assets/LowPoly_Foliage.meta
+/Assets/NamuFX/
+/Assets/NamuFX.meta
+/Assets/Nicrom/
+/Assets/Nicrom.meta
+/Assets/Pandazole_Ultimate_Pack/
+/Assets/Pandazole_Ultimate_Pack.meta
+/Assets/Polygonal Particles/
+/Assets/Polygonal Particles.meta
+/Assets/SimpleNaturePack/
+/Assets/SimpleNaturePack.meta
+/Assets/Vefects/
+/Assets/Vefects.meta
+/Assets/WeaponsAndPropsAssetPack_NAS/
+/Assets/WeaponsAndPropsAssetPack_NAS.meta
+/Assets/WoodsLifestyle/
+/Assets/WoodsLifestyle.meta

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2d49fc12b0b0754fb05eb2eb3f1499f, type: 3}
+  m_Name: Receta_bolsa_muestras
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialtiesRush.Crafting.RecipeData
+  id: bolsa_muestras
+  result: {fileID: 11400000, guid: b94d6731633a3284b91c98cb6600b5f7, type: 2}
+  resultCount: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 7f1d1f80b27eb7d4ca283efc80e1b2d1, type: 2}
+    count: 2
+  - item: {fileID: 11400000, guid: ae3d9e7004635b54e8e1a262e053dd5b, type: 2}
+    count: 1
+  station: 0
+  unlockedByDefault: 0
+  unlockHint: "Se desbloquea con la especialidad \xC1rboles"
+  craftSeconds: 1.2
+  backpackUpgrade: {x: 0, y: 0}

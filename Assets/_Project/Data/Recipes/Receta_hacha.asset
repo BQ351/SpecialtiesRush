@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2d49fc12b0b0754fb05eb2eb3f1499f, type: 3}
+  m_Name: Receta_hacha
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialtiesRush.Crafting.RecipeData
+  id: hacha
+  result: {fileID: 11400000, guid: 5d7578328f6572e409395ec513bb35dc, type: 2}
+  resultCount: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: f7342f89d09f6f948a54074c32255056, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: 0564791ac360f7247abb68c01d20c492, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: 3f66a40153564ea4eaef227b279167a1, type: 2}
+    count: 1
+  station: 0
+  unlockedByDefault: 1
+  unlockHint: 
+  craftSeconds: 1.2
+  backpackUpgrade: {x: 0, y: 0}

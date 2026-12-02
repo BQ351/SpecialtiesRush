@@ -1,0 +1,116 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a3b4c57aadd0ce48bca43efb3594bfd, type: 3}
+  m_Name: Especialidad_acampada
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialtiesRush.Specialties.SpecialtyData
+  id: acampada
+  displayName: Acampada y Fogatas
+  category: Actividades recreativas
+  categoryColor: {r: 0.95, g: 0.6, b: 0.2, a: 1}
+  playerClass: Amigo
+  prerequisite: {fileID: 11400000, guid: a9263b2395b61e74a80a086db63d3f1d, type: 2}
+  requirements:
+  - title: Elegir el sitio
+    type: 1
+    detail: Zona plana, lejos del agua y de ramas secas
+    gold: 15
+    silver: 30
+    bronze: 45
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: acampada.sitio
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: acampada.sitio
+  - title: Armar la tienda
+    type: 2
+    detail: Suelo, varillas, lona, estacas y vientos
+    gold: 60
+    silver: 100
+    bronze: 150
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: acampada.tienda
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: acampada.tienda
+  - title: Preparar la fogata
+    type: 2
+    detail: "C\xEDrculo de piedras \u2192 yesca \u2192 astillas \u2192 le\xF1a"
+    gold: 50
+    silver: 80
+    bronze: 120
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: acampada.fogata
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: acampada.fogata
+  - title: Encender y apagar con seguridad
+    type: 2
+    detail: Encender; apagar con agua y remover hasta que no haya brasas
+    gold: 30
+    silver: 50
+    bronze: 80
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: acampada.apagar
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: acampada.apagar
+  - title: Equipo personal
+    type: 4
+    detail: "Llevar en la mochila: cantimplora, linterna, botiqu\xEDn, br\xFAjula
+      y mapa"
+    gold: 30
+    silver: 60
+    bronze: 90
+    rule: 1
+    item: {fileID: 0}
+    count: 1
+    items:
+    - item: {fileID: 11400000, guid: 42db40cb3256c104fb06a79a028ecc23, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 87ee3c2dc882b1d449602f80cd42798c, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: ba98e2193e60b634c93ecf3dbff6a949, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 1d082a38e565d0f43ac8c5ec5d25e0ea, type: 2}
+      count: 1
+    - item: {fileID: 11400000, guid: 647bdcfd2a4e8d74982dada824ad954e, type: 2}
+      count: 1
+    eventKey: 
+    startImmediately: 0
+    startItems:
+    - {fileID: 11400000, guid: 42db40cb3256c104fb06a79a028ecc23, type: 2}
+    - {fileID: 11400000, guid: 87ee3c2dc882b1d449602f80cd42798c, type: 2}
+    - {fileID: 11400000, guid: ba98e2193e60b634c93ecf3dbff6a949, type: 2}
+    - {fileID: 11400000, guid: 1d082a38e565d0f43ac8c5ec5d25e0ea, type: 2}
+    - {fileID: 11400000, guid: 647bdcfd2a4e8d74982dada824ad954e, type: 2}
+    startOnCraftingStation: 0
+    startEventKey: 
+  recipesOnAccept: []
+  recipesOnComplete:
+  - {fileID: 11400000, guid: dde85bb24e3704e4a8e964c96a58f9f6, type: 2}
+  rewardText: "Mochila de campa\xF1a (8\xD75) y la fogata como punto de guardado"

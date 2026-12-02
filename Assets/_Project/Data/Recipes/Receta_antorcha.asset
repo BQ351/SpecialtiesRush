@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2d49fc12b0b0754fb05eb2eb3f1499f, type: 3}
+  m_Name: Receta_antorcha
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialtiesRush.Crafting.RecipeData
+  id: antorcha
+  result: {fileID: 11400000, guid: bef6985c3b8531c44bcb65a1aedb2fc6, type: 2}
+  resultCount: 1
+  ingredients:
+  - item: {fileID: 11400000, guid: 0564791ac360f7247abb68c01d20c492, type: 2}
+    count: 1
+  - item: {fileID: 11400000, guid: ac028ed997fcf8743a2cb5c36ad89230, type: 2}
+    count: 1
+  station: 1
+  unlockedByDefault: 1
+  unlockHint: 
+  craftSeconds: 1.2
+  backpackUpgrade: {x: 0, y: 0}

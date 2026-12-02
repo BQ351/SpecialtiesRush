@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a3b4c57aadd0ce48bca43efb3594bfd, type: 3}
+  m_Name: Especialidad_nudos
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialtiesRush.Specialties.SpecialtyData
+  id: nudos
+  displayName: Nudos
+  category: Actividades recreativas
+  categoryColor: {r: 0.95, g: 0.6, b: 0.2, a: 1}
+  playerClass: Amigo
+  prerequisite: {fileID: 0}
+  requirements:
+  - title: Conseguir cuerda
+    type: 0
+    detail: "Fabrica una cuerda (3 fibras en la mesa de trabajo) o toma una del rollo
+      junto a la caba\xF1a"
+    gold: 40
+    silver: 70
+    bronze: 120
+    rule: 1
+    item: {fileID: 0}
+    count: 1
+    items:
+    - item: {fileID: 11400000, guid: 3f66a40153564ea4eaef227b279167a1, type: 2}
+      count: 1
+    eventKey: 
+    startImmediately: 0
+    startItems:
+    - {fileID: 11400000, guid: 7f1d1f80b27eb7d4ca283efc80e1b2d1, type: 2}
+    - {fileID: 11400000, guid: 3f66a40153564ea4eaef227b279167a1, type: 2}
+    startOnCraftingStation: 1
+    startEventKey: 
+  - title: Partes de la cuerda
+    type: 1
+    detail: "Se\xF1alar chicote, firme y seno en una cuerda 3D"
+    gold: 20
+    silver: 40
+    bronze: 60
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: nudos.partes
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: nudos.partes
+  - title: "Atar 4 nudos b\xE1sicos"
+    type: 2
+    detail: "Llano, ballestrinque, as de gu\xEDa y ocho"
+    gold: 60
+    silver: 100
+    bronze: 160
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: nudos.cuatro
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: nudos.cuatro
+  - title: Nudo en uso
+    type: 3
+    detail: Usar el ballestrinque para fijar la cuerda y cruzar el arroyo
+    gold: 30
+    silver: 60
+    bronze: 90
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: nudos.uso
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: nudos.uso
+  recipesOnAccept: []
+  recipesOnComplete:
+  - {fileID: 11400000, guid: 022c29bc82b9a904780ead1cd93239c6, type: 2}
+  rewardText: Receta de cuerda reforzada y acceso al otro lado del arroyo

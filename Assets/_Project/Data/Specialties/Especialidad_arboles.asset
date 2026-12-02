@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a3b4c57aadd0ce48bca43efb3594bfd, type: 3}
+  m_Name: Especialidad_arboles
+  m_EditorClassIdentifier: Assembly-CSharp::SpecialtiesRush.Specialties.SpecialtyData
+  id: arboles
+  displayName: "\xC1rboles"
+  category: Estudio de la naturaleza
+  categoryColor: {r: 0.45, g: 0.8, b: 0.4, a: 1}
+  playerClass: Amigo
+  prerequisite: {fileID: 0}
+  requirements:
+  - title: Bolsa de muestras
+    type: 0
+    detail: "2 fibras + 1 tela \u2192 bolsa en la mesa de trabajo"
+    gold: 30
+    silver: 60
+    bronze: 90
+    rule: 0
+    item: {fileID: 11400000, guid: b94d6731633a3284b91c98cb6600b5f7, type: 2}
+    count: 1
+    items: []
+    eventKey: 
+    startImmediately: 0
+    startItems:
+    - {fileID: 11400000, guid: 7f1d1f80b27eb7d4ca283efc80e1b2d1, type: 2}
+    - {fileID: 11400000, guid: ae3d9e7004635b54e8e1a262e053dd5b, type: 2}
+    startOnCraftingStation: 1
+    startEventKey: 
+  - title: Recoger hojas
+    type: 5
+    detail: "5 hojas de 5 \xE1rboles distintos"
+    gold: 90
+    silver: 150
+    bronze: 240
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: arboles.hojas
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: arboles.hojas
+  - title: Identificar
+    type: 1
+    detail: "Emparejar hoja, \xE1rbol y nombre en la mesa de estudio"
+    gold: 40
+    silver: 70
+    bronze: 110
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: arboles.identificar
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: arboles.identificar
+  - title: Edad de un tronco
+    type: 1
+    detail: "Contar los anillos de un toc\xF3n"
+    gold: 20
+    silver: 40
+    bronze: 60
+    rule: 2
+    item: {fileID: 0}
+    count: 1
+    items: []
+    eventKey: arboles.edad
+    startImmediately: 0
+    startItems: []
+    startOnCraftingStation: 0
+    startEventKey: arboles.edad
+  recipesOnAccept:
+  - {fileID: 11400000, guid: e01ce7815ef95f648a259baf5c649be3, type: 2}
+  recipesOnComplete: []
+  rewardText: Herbario consultable en el cuaderno de campo
